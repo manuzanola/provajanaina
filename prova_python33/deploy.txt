@@ -1,0 +1,3 @@
+sinto muito eu desisti antes de chegar nessa parte :(
+
+Existe o arquivo app.py, requirements.txt lista pandas, plotly, streamlit, openpyxl e python-calamine e Usa st.title. Pelo menos um pontinho pra eu ficar com 70 <3
